@@ -1,0 +1,14 @@
+backend/target/
+backend/.mvn/
+*.class
+*.jar
+
+frontend/node_modules/
+frontend/dist/
+
+.env
+*.env
+
+.idea/
+*.iml
+.vscode/
