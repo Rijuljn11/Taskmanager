@@ -21,7 +21,9 @@ jobs:
 
       - name: Build backend
         working-directory: backend
-        run: ./mvnw clean package -DskipTests
+        run: |
+          chmod +x mvnw
+          ./mvnw clean package -DskipTests
 
       - name: Set up Node
         uses: actions/setup-node@v4
